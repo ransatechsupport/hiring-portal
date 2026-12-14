@@ -1,0 +1,21 @@
+# Environment variables
+.env
+
+# SQLite databases
+*.db
+*.db-journal
+
+# Python
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Node / Angular
+node_modules/
+dist/
+.angular/
+
+# Uploaded resumes / files
+uploads/
+backend/uploads/
